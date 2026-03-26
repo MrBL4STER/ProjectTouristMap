@@ -1,0 +1,117 @@
+.route-form {
+  width: 100%;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  font-size: 13px;
+  color: #374151;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102,126,234,0.1);
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.difficulty {
+  display: flex;
+  gap: 8px;
+}
+
+.diff {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.diff.easy { color: #10b981; }
+.diff.medium { color: #f59e0b; }
+.diff.hard { color: #ef4444; }
+
+.diff.active {
+  border-color: currentColor;
+  background: rgba(102,126,234,0.05);
+}
+
+.diff.easy.active {
+  background: rgba(16,185,129,0.1);
+  border-color: #10b981;
+}
+
+.diff.medium.active {
+  background: rgba(245,158,11,0.1);
+  border-color: #f59e0b;
+}
+
+.diff.hard.active {
+  background: rgba(239,68,68,0.1);
+  border-color: #ef4444;
+}
+
+.diff:hover {
+  transform: translateY(-2px);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.cancel,
+.save {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cancel {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.cancel:hover {
+  background: #e5e7eb;
+}
+
+.save {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.save:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102,126,234,0.4);
+}
